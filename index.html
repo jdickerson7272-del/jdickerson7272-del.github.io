@@ -4,43 +4,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Joseph Dickerson | Petroleum Engineering</title>
-    
-    <!-- Modern Web Fonts -->
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
+
     <!-- Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <style>
         :root {
-            --bg-dark: #0b1120;
-            --bg-card: #1e293b;
-            --bg-nav: rgba(11, 17, 32, 0.85);
-            --text-main: #f8fafc;
-            --text-muted: #94a3b8;
-            --accent-blue: #3b82f6;
-            --accent-light: #38bdf8;
-            --accent-glow: rgba(56, 189, 248, 0.25);
-            --border-subtle: rgba(255, 255, 255, 0.05);
-            --border-hover: rgba(56, 189, 248, 0.4);
+            --bg-dark: #0c1410;
+            --bg-card: #15201a;
+            --bg-nav: rgba(12, 20, 16, 0.92);
+            --text-main: #f1f5f2;
+            --text-muted: #a4afa8;
+            --green: #2f7d4f;
+            --green-light: #6fbf8e;
+            --green-glow: rgba(111, 191, 142, 0.18);
+            --gray: #a3aeb0;
+            --gray-soft: rgba(163, 174, 176, 0.12);
+            --border-subtle: rgba(255, 255, 255, 0.06);
+            --border-hover: rgba(111, 191, 142, 0.45);
         }
 
-        html {
-            scroll-behavior: smooth;
-        }
+        html { scroll-behavior: smooth; }
 
         body {
             font-family: 'Inter', sans-serif;
             background-color: var(--bg-dark);
-            /* Technical Blueprint Grid & Glow Effect */
-            background-image: 
-                linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
-                radial-gradient(circle at 15% 50%, rgba(59, 130, 246, 0.12), transparent 25%),
-                radial-gradient(circle at 85% 30%, rgba(56, 189, 248, 0.12), transparent 25%);
-            background-size: 40px 40px, 40px 40px, 100% 100%, 100% 100%;
+            background-image:
+                radial-gradient(circle at 15% 40%, rgba(47, 125, 79, 0.14), transparent 30%),
+                radial-gradient(circle at 85% 25%, rgba(163, 174, 176, 0.06), transparent 25%);
             background-attachment: fixed;
             color: var(--text-main);
             line-height: 1.7;
@@ -49,7 +45,7 @@
             overflow-x: hidden;
         }
 
-        /* Sticky Navigation */
+        /* Navigation */
         nav {
             position: fixed;
             top: 0;
@@ -66,15 +62,14 @@
             color: var(--text-main);
             text-decoration: none;
             margin: 0 1.5rem;
-            font-weight: 600;
-            font-size: 0.9rem;
-            letter-spacing: 1px;
+            font-weight: 500;
+            font-size: 0.85rem;
+            letter-spacing: 1.5px;
             text-transform: uppercase;
             position: relative;
             padding-bottom: 5px;
             transition: color 0.3s ease;
         }
-        /* Animated Nav Underline */
         nav a::after {
             content: '';
             position: absolute;
@@ -82,17 +77,13 @@
             height: 2px;
             bottom: 0;
             left: 0;
-            background-color: var(--accent-light);
+            background-color: var(--gray);
             transition: width 0.3s ease;
         }
-        nav a:hover {
-            color: var(--accent-light);
-        }
-        nav a:hover::after {
-            width: 100%;
-        }
+        nav a:hover { color: var(--green-light); }
+        nav a:hover::after { width: 100%; }
 
-        /* Hero Section */
+        /* Hero */
         header {
             min-height: 100vh;
             display: flex;
@@ -101,41 +92,35 @@
             align-items: center;
             text-align: center;
             padding: 2rem;
-            position: relative;
         }
         .hero-badge {
-            background: rgba(59, 130, 246, 0.1);
-            color: var(--accent-light);
+            background: var(--gray-soft);
+            color: var(--gray);
             padding: 0.5rem 1.2rem;
             border-radius: 50px;
-            border: 1px solid rgba(59, 130, 246, 0.3);
-            font-size: 0.85rem;
+            border: 1px solid rgba(163, 174, 176, 0.3);
+            font-size: 0.8rem;
             font-weight: 600;
             margin-bottom: 1.5rem;
-            letter-spacing: 1px;
-            animation: pulse 2.5s infinite;
-        }
-        @keyframes pulse {
-            0% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.4); }
-            70% { box-shadow: 0 0 0 10px rgba(56, 189, 248, 0); }
-            100% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0); }
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
         }
         header h1 {
             margin: 0;
             font-size: 4.5rem;
             font-weight: 700;
             letter-spacing: -1px;
-            background: linear-gradient(to right, #ffffff, #38bdf8);
+            background: linear-gradient(to right, #ffffff, var(--green-light));
             -webkit-background-clip: text;
+            background-clip: text;
             -webkit-text-fill-color: transparent;
         }
         header h2 {
             margin: 1rem 0 1.5rem 0;
-            font-size: 1.5rem;
+            font-size: 1.4rem;
             color: var(--text-muted);
             font-weight: 400;
         }
-        
         .location-tag {
             color: var(--text-muted);
             font-size: 1rem;
@@ -143,20 +128,18 @@
             align-items: center;
             gap: 0.5rem;
         }
-        .location-tag i {
-            color: var(--accent-light);
-        }
+        .location-tag i { color: var(--green-light); }
 
         .container {
             max-width: 1000px;
             margin: 0 auto;
             padding: 2rem;
         }
-        
-        /* Scroll Animation Classes */
+
+        /* Scroll animation */
         .scroll-hidden {
             opacity: 0;
-            transform: translateY(40px);
+            transform: translateY(30px);
             transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
         }
         .scroll-show {
@@ -167,27 +150,27 @@
         section {
             margin-bottom: 6rem;
             padding-top: 5rem;
-            margin-top: -5rem; /* Offset for sticky nav targeting */
+            margin-top: -5rem;
         }
         section > h2 {
-            font-size: 2rem;
+            font-size: 1.9rem;
             color: var(--text-main);
             margin-bottom: 2rem;
             display: flex;
             align-items: center;
         }
         section > h2 i {
-            color: var(--accent-blue);
+            color: var(--green-light);
             margin-right: 1rem;
-            font-size: 1.8rem;
+            font-size: 1.6rem;
         }
 
-        /* Glassmorphism Cards */
+        /* Cards */
         .card {
             background-color: var(--bg-card);
             border: 1px solid var(--border-subtle);
             padding: 2rem;
-            border-radius: 16px;
+            border-radius: 12px;
             margin-bottom: 1.5rem;
             position: relative;
             overflow: hidden;
@@ -197,58 +180,55 @@
             content: "";
             position: absolute;
             top: 0; left: 0; width: 4px; height: 100%;
-            background: var(--accent-blue);
+            background: var(--green);
             opacity: 0;
             transition: opacity 0.3s ease;
         }
         .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 30px -10px var(--accent-glow);
+            transform: translateY(-4px);
+            box-shadow: 0 10px 30px -12px var(--green-glow);
             border-color: var(--border-hover);
         }
-        .card:hover::before {
-            opacity: 1;
-        }
+        .card:hover::before { opacity: 1; }
         .card h3 {
             margin-top: 0;
-            font-size: 1.25rem;
+            font-size: 1.2rem;
             color: var(--text-main);
             display: flex;
             justify-content: space-between;
             align-items: center;
             flex-wrap: wrap;
+            gap: 0.5rem;
         }
         .card h4 {
-            color: var(--accent-light);
+            color: var(--green-light);
             margin: -0.5rem 0 1rem 0;
             font-weight: 500;
         }
         .date {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-            background: rgba(255, 255, 255, 0.05);
+            font-size: 0.8rem;
+            color: var(--gray);
+            background: var(--gray-soft);
             padding: 0.3rem 0.8rem;
             border-radius: 20px;
-            border: 1px solid var(--border-subtle);
+            border: 1px solid rgba(163, 174, 176, 0.25);
+            font-weight: 500;
         }
         ul {
             padding-left: 1.2rem;
             margin-bottom: 0;
             color: var(--text-muted);
         }
-        li {
-            margin-bottom: 0.75rem;
-        }
-        li strong {
-            color: var(--text-main);
-        }
+        li { margin-bottom: 0.75rem; }
+        li strong { color: var(--text-main); }
 
-        /* Skills Pills */
+        /* Skills */
         .skills-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 1.5rem;
         }
+        .skills-grid .card { margin-bottom: 0; }
         .tags-container {
             display: flex;
             flex-wrap: wrap;
@@ -256,24 +236,23 @@
             margin-top: 1rem;
         }
         .tag {
-            background: rgba(59, 130, 246, 0.1);
-            color: var(--accent-light);
-            padding: 0.5rem 1.2rem;
+            background: rgba(47, 125, 79, 0.15);
+            color: var(--green-light);
+            padding: 0.5rem 1.1rem;
             border-radius: 50px;
             font-size: 0.85rem;
-            font-weight: 600;
-            border: 1px solid rgba(59, 130, 246, 0.2);
+            font-weight: 500;
+            border: 1px solid rgba(47, 125, 79, 0.35);
             transition: all 0.3s ease;
             cursor: default;
         }
         .tag:hover {
-            background: var(--accent-blue);
+            background: var(--green);
             color: #fff;
-            transform: scale(1.05);
-            box-shadow: 0 4px 15px var(--accent-glow);
+            transform: translateY(-2px);
         }
 
-        /* Interactive Contact Grid */
+        /* Contact */
         .contact-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -283,7 +262,7 @@
             background-color: var(--bg-card);
             border: 1px solid var(--border-subtle);
             padding: 2rem;
-            border-radius: 16px;
+            border-radius: 12px;
             text-align: center;
             text-decoration: none;
             color: var(--text-main);
@@ -294,29 +273,19 @@
             justify-content: center;
         }
         .contact-card:hover {
-            transform: translateY(-8px);
-            border-color: var(--accent-light);
-            box-shadow: 0 10px 25px -5px var(--accent-glow);
-            background: rgba(30, 41, 59, 0.8);
+            transform: translateY(-6px);
+            border-color: var(--green-light);
+            box-shadow: 0 10px 25px -8px var(--green-glow);
         }
         .contact-card i {
-            font-size: 2.5rem;
-            color: var(--accent-blue);
+            font-size: 2.2rem;
+            color: var(--gray);
             margin-bottom: 1rem;
             transition: color 0.3s ease;
         }
-        .contact-card:hover i {
-            color: var(--accent-light);
-        }
-        .contact-card h3 {
-            margin: 0 0 0.5rem 0;
-            font-size: 1.1rem;
-        }
-        .contact-card p {
-            margin: 0;
-            color: var(--text-muted);
-            font-size: 0.95rem;
-        }
+        .contact-card:hover i { color: var(--green-light); }
+        .contact-card h3 { margin: 0 0 0.5rem 0; font-size: 1.1rem; }
+        .contact-card p { margin: 0; color: var(--text-muted); font-size: 0.95rem; }
 
         footer {
             text-align: center;
@@ -324,15 +293,13 @@
             color: var(--text-muted);
             border-top: 1px solid var(--border-subtle);
             font-size: 0.9rem;
-            background: rgba(11, 17, 32, 0.9);
+            background: rgba(12, 20, 16, 0.95);
         }
 
-        /* Mobile Responsiveness */
         @media (max-width: 768px) {
             header h1 { font-size: 3rem; }
-            nav a { margin: 0 0.5rem; font-size: 0.75rem; }
-            .card h3 { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
-            .date { margin-top: 0.5rem; }
+            nav a { margin: 0 0.5rem; font-size: 0.7rem; }
+            .card h3 { flex-direction: column; align-items: flex-start; }
         }
     </style>
 </head>
@@ -341,7 +308,7 @@
     <nav>
         <a href="#education">Education</a>
         <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
         <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
     </nav>
@@ -349,74 +316,78 @@
     <header id="home">
         <div class="hero-badge">Class of 2029</div>
         <h1>Joseph Dickerson</h1>
-        <h2>Petroleum Engineering | Data Analytics & Automation</h2>
+        <h2>Petroleum Engineering | Sustainable Energy Systems &amp; Data Analytics</h2>
         <div class="location-tag">
             <i class="fa-solid fa-location-dot"></i> Edmond, OK
         </div>
     </header>
 
     <div class="container">
-        
+
         <section id="education" class="scroll-hidden">
             <h2><i class="fa-solid fa-graduation-cap"></i> Education</h2>
-            
+
             <div class="card">
                 <h3>University of Oklahoma, Norman <span class="date">August 2025 – Present</span></h3>
                 <h4>Bachelor of Science in Petroleum Engineering</h4>
                 <ul>
-                    <li><strong>Minors:</strong> Geology and Data Science.</li>
+                    <li><strong>Minor:</strong> Geology</li>
+                    <li><strong>Certificates:</strong> Sustainable Energy Systems (SES) Certificate; Data Analytics Certificate</li>
                     <li><strong>GPA:</strong> 3.5 | Attending with a tuition waiver based on ACT merit.</li>
                 </ul>
             </div>
 
             <div class="card">
                 <h3>Oklahoma Aviation, Wiley Post Airport <span class="date">February 2024 – August 2026</span></h3>
-                <h4>Private Pilot's License Training</h4>
+                <h4>Private Pilot's License</h4>
                 <ul>
-                    <li>Flight training encompasses aircraft maneuvers, navigation, emergency procedures, and comprehensive cross-country flight planning.</li>
+                    <li>Earned my Private Pilot's License. Training covered aircraft maneuvers, navigation, emergency procedures, and comprehensive cross-country flight planning.</li>
                 </ul>
             </div>
         </section>
 
         <section id="experience" class="scroll-hidden">
             <h2><i class="fa-solid fa-briefcase"></i> Professional Experience</h2>
-            
+
             <div class="card">
                 <h3>Ted's Cafe Escondido <span class="date">May 2026 – August 2026</span></h3>
                 <h4>Server</h4>
                 <ul>
-                    <li>Managed high-volume service requirements under pressure, utilizing conversational Spanish to communicate effectively with diverse back-of-house teams and execute time-sensitive tasks.</li>
+                    <li>Managed high-volume service requirements under pressure, using conversational Spanish to communicate effectively with diverse back-of-house teams and execute time-sensitive tasks.</li>
                 </ul>
             </div>
 
             <div class="card">
                 <h3>Frida Southwest <span class="date">October 2023 – August 2025</span></h3>
-                <h4>Food Runner & Host Operations</h4>
+                <h4>Food Runner &amp; Host Operations</h4>
                 <ul>
-                    <li>Navigated simultaneous responsibilities in front-of-house logistics and back-of-house support, demonstrating strong adaptability and cross-functional communication in a premier fine dining setting.</li>
+                    <li>Balanced simultaneous responsibilities in front-of-house logistics and back-of-house support, demonstrating adaptability and cross-functional communication in a fine dining setting.</li>
                 </ul>
             </div>
         </section>
 
-        <section id="projects" class="scroll-hidden">
-            <h2><i class="fa-solid fa-flask"></i> Academic Projects</h2>
-            
+        <section id="research" class="scroll-hidden">
+            <h2><i class="fa-solid fa-flask"></i> Research</h2>
+
             <div class="card">
-                <h3>SES Research Grant Proposal <span class="date">August 2026 – Present</span></h3>
-                <h4>Lead Author & Researcher</h4>
+                <h3>SES Undergraduate Research Award <span class="date">Academic Year 2026–27</span></h3>
+                <h4>Principal Researcher | Faculty Mentor: Dr. Greene</h4>
                 <ul>
-                    <li>Engineering a Python model applying thermodynamic standards to evaluate Dynamic Line Ratings (DLR) on 138kV transmission networks.</li>
-                    <li>Visualizing historical meteorological data using TIBCO Spotfire to demonstrate how DLR increases renewable energy capacity without requiring expensive infrastructure teardowns.</li>
+                    <li><strong>Project:</strong> Evaluating the Impact of Extreme Weather on Transmission Bottlenecks: Dynamic Line Ratings as a Software Alternative to Physical Rebuilds.</li>
+                    <li>Awarded a $2,000 research grant by the University of Oklahoma Sustainable Energy Systems (SES) Certificate Program.</li>
+                    <li>Developing a Python model that applies thermodynamic standards to evaluate Dynamic Line Ratings (DLR) on 138 kV transmission networks.</li>
+                    <li>Visualizing historical meteorological data in TIBCO Spotfire to show how DLR can increase transmission capacity for renewable energy without costly infrastructure rebuilds.</li>
+                    <li>Will present findings as a poster at the OU Honors College Undergraduate Research Day, Spring 2027.</li>
                 </ul>
             </div>
         </section>
 
         <section id="skills" class="scroll-hidden">
-            <h2><i class="fa-solid fa-bolt"></i> Technical Skills & Involvement</h2>
-            
+            <h2><i class="fa-solid fa-bolt"></i> Technical Skills &amp; Involvement</h2>
+
             <div class="skills-grid">
                 <div class="card">
-                    <h3>Software & Languages</h3>
+                    <h3>Skills</h3>
                     <div class="tags-container">
                         <span class="tag"><i class="fa-brands fa-python"></i> Python</span>
                         <span class="tag"><i class="fa-solid fa-chart-line"></i> TIBCO Spotfire</span>
@@ -425,7 +396,7 @@
                         <span class="tag"><i class="fa-solid fa-plane"></i> Aviation Routing</span>
                     </div>
                 </div>
-                
+
                 <div class="card">
                     <h3>Collegiate Affiliations</h3>
                     <ul>
@@ -452,11 +423,6 @@
                     <h3>Personal Email</h3>
                     <p>jdickerson7272@gmail.com</p>
                 </a>
-                <a href="tel:+14054032938" class="contact-card">
-                    <i class="fa-solid fa-phone"></i>
-                    <h3>Phone</h3>
-                    <p>(405) 403-2938</p>
-                </a>
             </div>
         </section>
 
@@ -466,7 +432,6 @@
         <p>&copy; 2026 Joseph Dickerson. Built for engineering and operations excellence.</p>
     </footer>
 
-    <!-- Script to trigger the scroll animation -->
     <script>
         const observer = new IntersectionObserver((entries) => {
             entries.forEach((entry) => {
@@ -479,8 +444,7 @@
             rootMargin: "0px 0px -50px 0px"
         });
 
-        const hiddenElements = document.querySelectorAll('.scroll-hidden');
-        hiddenElements.forEach((el) => observer.observe(el));
+        document.querySelectorAll('.scroll-hidden').forEach((el) => observer.observe(el));
     </script>
 </body>
 </html>
